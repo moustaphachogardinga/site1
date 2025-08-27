@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EcoServices - Accueil</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🌱 EcoServices</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Des services verts pour un avenir durable</h1>
+      <button id="discover-btn">Découvrir nos services</button>
+    </section>
+
+    <section class="services">
+      <h2>Nos Services</h2>
+      <div class="cards">
+        <div class="card" onclick="showDetails('nettoyage')">
+          <h3>Nettoyage Vert</h3>
+          <p>Produits naturels, sans pollution.</p>
+        </div>
+        <div class="card" onclick="showDetails('jardinage')">
+          <h3>Jardinage Bio</h3>
+          <p>Entretien écologique des espaces verts.</p>
+        </div>
+        <div class="card" onclick="showDetails('recyclage')">
+          <h3>Recyclage</h3>
+          <p>Collecte et tri responsable des déchets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <button onclick="window.location.href='contact.html'">Nous contacter</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 EcoServices. Tous droits réservés.</p>
+    <div class="socials">
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
